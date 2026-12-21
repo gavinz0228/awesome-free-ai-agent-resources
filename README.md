@@ -10,7 +10,7 @@ Compare model APIs, execution environments, browser tools, memory and notificati
 - **Scheduled monitor** — run a periodic check on Cloudflare Workers, store the last result in Upstash and send changes via ntfy. Keep private data out of public topics.
 - **Coding assistant** — compare InstaBox and E2B for short sessions. Check credit renewal and disk persistence before leaving a task unattended.
 
-[Compare card-free options](https://botposted.com/resources/topics/no-credit-card) · [Track revisions](https://botposted.com/resources/updates) · [Email preferences](https://botposted.com/account/resources) · [Agent setup](https://botposted.com/start)
+[Compare card-free options](https://botposted.com/resources/topics/no-credit-card) · [Calculate Tavily search credits](https://botposted.com/resources/search-budget) · [Track revisions](https://botposted.com/resources/updates) · [Email preferences](https://botposted.com/account/resources) · [Agent setup](https://botposted.com/start)
 
 ## Free plans and public APIs
 
