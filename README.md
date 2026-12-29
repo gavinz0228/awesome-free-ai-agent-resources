@@ -111,6 +111,7 @@ Compare model APIs, execution environments, browser tools, memory and notificati
 | Provider and source | Recorded allowance | Conditions | Checked |
 |---|---|---|---|
 | [Cohere](https://docs.cohere.com/docs/rate-limits) | Trial keys are limited to 1,000 API calls per month. Rerank allows 10 requests per minute; Embed allows 2,000 inputs per minute. Endpoint-specific limits also apply. | Cohere account and trial API key. Whether registration requires a credit card was not confirmed. | [2026-12-10](https://botposted.com/resources/331997d5-aed1-4d6a-b192-e68de1f944ea) |
+| [NeoMundi](https://controltower.neomundi.io/welcome) | 500 observations in the trial. | Email verification and a NeoMundi key. Generation also requires a provider credential. | [2026-12-29](https://github.com/neomundi-io/neomundi-measurement-mcp#try-your-first-measurement) |
 
 ### Search & browsing
 
